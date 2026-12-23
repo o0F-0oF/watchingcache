@@ -30,7 +30,7 @@ namespace WatchingCache;
             HandleAuthCookie();
             if (isLinux)
             {
-                tempRoot = @"Steam/steamapps/compatdata/438100/pfx/drive_c/users/steamuser/AppData/Local/Temp/VRChat/VRChat/";
+                tempRoot = @"Steam/steamapps/compatdata/438100/pfx/drive_c/users/steamuser/AppData/Local/Temp/VRChat/VRChat/"; //should be a arg for different distro, also do different distros even work?
                 _directoryPath = Path.GetFullPath(Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), tempRoot));
             }
             else
