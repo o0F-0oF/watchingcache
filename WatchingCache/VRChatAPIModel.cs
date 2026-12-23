@@ -1,4 +1,5 @@
-﻿using System.Net;
+//Credit to Nick (IsThatTheRealNick), thank you for the slinky
+using System.Net;
 using System.Net.Http.Headers;
 using System.Text;
 using System.Text.Json;
